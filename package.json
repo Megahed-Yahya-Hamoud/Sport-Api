@@ -1,0 +1,6 @@
+{
+  "name": "my-api",
+  "dependencies": {
+    "json-server": "0.17.4"
+  }
+}
